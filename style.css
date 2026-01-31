@@ -1,0 +1,521 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    list-style-type: none;
+    text-decoration: none;
+    transition: all .35s;
+    user-select: none;
+    outline: none;
+    border: none;
+}
+
+.language {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    position: fixed;
+    justify-content: flex-start;
+    align-items: flex-start;
+    top: 15px;
+    left: 15px;
+
+    button {
+        padding: 10px 15px;
+        padding-right: 130px;
+        border-bottom: 1px solid silver;
+        font-size: 19px;
+        color: silver;
+        background: transparent;
+        cursor: pointer;
+    }
+}
+
+.up {
+    background: linear-gradient(black, #222);
+    color: white;
+    padding: 25px 0px;
+}
+
+h1 {
+    color: transparent;
+    background: linear-gradient(to left,
+            #D17F3E, black);
+    background-clip: text;
+    font-size: 45px;
+    font-weight: 100;
+    animation: txt 5s linear infinite;
+}
+
+@keyframes txt {
+    to {
+        background-position-x: -1000px;
+    }
+}
+
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 0px;
+
+    section {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        nav {
+            display: flex;
+            gap: 30px;
+        }
+
+        .icon {
+            display: flex;
+            gap: 30px;
+        }
+
+    }
+}
+
+section {
+    width: 1400px;
+}
+
+.lamp {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    section {
+        display: flex;
+        justify-content: space-between;
+
+        .info {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            gap: 35px;
+
+            p {
+                font-size: 55px;
+                width: 700px;
+                line-height: 75px;
+            }
+
+            span {
+                color: #d3d3d3;
+                font-size: 23px;
+                width: 550px;
+                line-height: 30px;
+            }
+
+            button {
+                background: #AA572D;
+                font-size: 19px;
+                cursor: pointer;
+                color: white;
+                padding: 12px 55px;
+                border-radius: 15px;
+                margin-top: 70px;
+            }
+        }
+    }
+}
+
+.welcome {
+    padding: 150px 0px;
+    gap: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: url("pictures/2.jpg.jpg");
+    background-size: cover;
+    background-position: center;
+
+    p {
+        font-size: 50px;
+        color: #AA572D;
+    }
+
+    span {
+        font-size: 20px;
+        color: #acacac;
+        line-height: 30px;
+        width: 750px;
+        text-align: center;
+    }
+}
+
+.our {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    background: black;
+    color: white;
+
+    img {
+        width: 100%;
+        height: 100%;
+    }
+
+    .info {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 50px;
+        padding: 100px;
+
+        p {
+            font-size: 50px;
+        }
+
+        span {
+            color: #acacac;
+            font-size: 20px;
+            text-align: justify;
+            line-height: 30px;
+            text-indent: 75px;
+        }
+    }
+}
+
+.best {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    padding: 50px 0px;
+    background: black;
+
+    h3 {
+        color: #AA572D;
+        font-size: 50px;
+        font-weight: 100;
+        text-transform: capitalize;
+    }
+
+    section {
+        width: 1400px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 25px;
+
+        ion-icon {
+            font-size: 50px;
+            color: #acacac;
+            cursor: pointer;
+        }
+
+        .panel {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 25px;
+
+            .item {
+                background: linear-gradient(black, #1D1D1D);
+                color: white;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                flex-direction: column;
+                padding: 20px;
+                height: 500px;
+                border-radius: 15px;
+
+                p {
+                    font-size: 22px;
+                }
+
+                span {
+                    font-size: 18px;
+                    color: #D17F3E;
+                }
+            }
+        }
+    }
+}
+
+.collections {
+    padding: 100px 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    justify-content: center;
+    align-items: center;
+    background: black;
+
+    h3 {
+        color: #AA572D;
+        font-size: 40px;
+        font-weight: 100;
+    }
+
+    section {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-content: space-between;
+        gap: 35px 3%;
+
+        .all {
+            height: 500px;
+            background-size: cover !important;
+            background-position: center !important;
+        }
+
+        .a1 {
+            width: 35%;
+        }
+
+        .a2 {
+            width: 62%;
+        }
+
+        .a3 {
+            width: 48.5%;
+        }
+
+        .a4 {
+            width: 48.5%;
+        }
+
+        .a5 {
+            width: 23%;
+        }
+
+        .a6 {
+            width: 48%;
+        }
+
+        .a7 {
+            width: 23%;
+        }
+    }
+}
+
+.seile {
+    padding: 100px 0px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: black;
+
+    section {
+        display: flex;
+        justify-content: center;
+        padding: 100px 0px;
+        gap: 35px;
+        flex-direction: column;
+        align-items: flex-start;
+        background: url("pictures/15.jpg.jpg");
+        background-size: cover !important;
+        background-position: center !important;
+        color: white;
+
+        p {
+            font-size: 55px;
+            width: 650px;
+            line-height: 75px;
+        }
+
+        span {
+            color: #d3d3d3;
+            font-size: 23px;
+            line-height: 30px;
+            font-weight: 100;
+            width: 600px;
+        }
+
+        button {
+            background: #AA572D;
+            font-size: 19px;
+            cursor: pointer;
+            color: white;
+            padding: 12px 55px;
+            border-radius: 15px;
+            margin-top: 70px;
+        }
+    }
+}
+
+.latest {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    padding: 50px 0px;
+    background: black;
+
+    h3 {
+        color: #AA572D;
+        font-size: 50px;
+        font-weight: 100;
+        text-transform: capitalize;
+    }
+
+    section {
+        width: 1400px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+
+        ion-icon {
+            font-size: 50px;
+            color: white;
+            cursor: pointer;
+        }
+
+        .panel {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 25px;
+
+            .item {
+                color: white;
+                display: flex;
+                justify-content: space-between;
+                align-items: flex-start;
+                flex-direction: column;
+                padding: 20px;
+                border-radius: 15px;
+                gap: 20px;
+                height: 750px;
+
+                img {
+                    width: 100%;
+                }
+
+                p {
+                    color: white;
+                    font-size: 20px;
+                    line-height: 25px;
+                }
+
+                span {
+                    color: #acacac;
+                    font-size: 17px;
+                    width: 400px;
+                }
+
+                button {
+                    background: black;
+                    font-size: 17px;
+                    cursor: pointer;
+                    color: white;
+                    padding: 10px 50px;
+                    border: 1px solid white;
+                    border-radius: 15px;
+                }
+
+            }
+        }
+    }
+}
+
+.finish {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    background: #171717;
+    padding: 20px 0px;
+
+    section {
+        width: 1400px;
+        display: flex;
+        justify-content: flex-start;
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 100px;
+
+        .h1 {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            width: 100%;
+            gap: 50px;
+            height: 100%;
+
+            .subscribe {
+                display: flex;
+                justify-content: flex-start;
+                align-items: flex-start;
+                flex-direction: column;
+                gap: 20px;
+
+                h3 {
+                    font-size: 30px;
+                    color: white;
+                    font-weight: 100;
+                }
+
+                p {
+                    font-size: 18px;
+                    color: #acacac;
+                    width: 340px;
+                    line-height: 25px;
+                }
+
+                .input {
+                    display: flex;
+                    justify-content: flex-start;
+                    align-items: flex-start;
+
+                    input {
+                        padding: 9px 30px;
+                        border-radius: 10px 0px 0px 10px;
+                        background: #222;
+                        font-size: 15px;
+                    }
+
+                    button {
+                        padding: 9px 30px;
+                        background: #AA572D;
+                        color: white;
+                        font-size: 15px;
+                        cursor: pointer;
+                        border-radius: 0px 10px 10px 0px;
+                    }
+
+                    .ion-icon {
+                        display: flex;
+                        justify-content: flex-start;
+                        align-items: flex-start;
+                    }
+
+
+                }
+            }
+
+            .text {
+                display: flex;
+                flex-direction: column;
+                font-size: 17px;
+                gap: 10px;
+
+                p {
+                    cursor: pointer;
+                }
+            }
+        }
+
+        .p {
+            width: 100%;
+            border-top: 1px solid #acacac;
+            padding: 50px 0px;
+            text-align: center;
+            color: #acacac;
+            font-size: 13px;
+
+        }
+    }
+}
